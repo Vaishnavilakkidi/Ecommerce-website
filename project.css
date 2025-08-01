@@ -1,0 +1,29 @@
+* {
+  margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif;
+}
+body { background: #f5f8ff; }
+.wrapper { width: 90%; margin: auto; }
+#search-container { margin: 1em 0; }
+#search-input {
+  width: 40%; padding: 0.5em; border: 2px solid #6759ff; border-radius: 5px;
+}
+#buttons { margin-bottom: 1em; }
+.button-value {
+  margin-right: 0.5em; padding: 0.7em 1.5em;
+  border: 2px solid #6759ff; background: transparent;
+  color: #6759ff; border-radius: 20px; cursor: pointer;
+}
+.button-value.active {
+  background: #6759ff; color: white;
+}
+#products {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 1em;
+}
+.card {
+  padding: 1em; background: white; border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center;
+}
+.hide { display: none; }
+
+img { max-height: 150px; object-fit: contain; width: 100%; }
